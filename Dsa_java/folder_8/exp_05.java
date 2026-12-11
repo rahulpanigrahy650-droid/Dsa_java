@@ -4,7 +4,7 @@ public class exp_05 {
     public static void reverse(int n,int arr[]){
         int start =0 ;
         int end = n-1;
-        while(start < end){
+        while(start < end){ // not using<= cuz if then start= end
             int temp = arr[start];
             arr[start] = arr[end];
             arr[end] = temp;    

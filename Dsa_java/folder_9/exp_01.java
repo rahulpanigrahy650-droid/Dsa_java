@@ -5,9 +5,11 @@ public class exp_01 {
         int curr_sum = 0;
         int max_sum = Integer.MIN_VALUE;
         for(int i=0;i<n;i++){
+            int start = i;
             for(int j=i;j<n;j++){  
+                int end = j;
                 curr_sum = 0;
-                for(int k=i;k<=j;k++){
+                for(int k=start;k<=end;k++){
                     curr_sum+=arr[k];
                 }
                     System.out.println(curr_sum);

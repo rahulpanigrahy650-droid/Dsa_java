@@ -1,4 +1,4 @@
-package folder_8;
+package folder_8; // array as function argument
 import java.util.*;
 
 import java.util.Scanner;

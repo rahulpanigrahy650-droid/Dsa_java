@@ -1,6 +1,6 @@
-package folder_9;
+package folder_9; // Trap Rain Water using prefix maximum and suffix maximum approach
 import java.util.*; // t.c = o(n)
-
+// Dsa shhet 4 , assignment 4
 public class exp_04 {
 
     public static int trappedRainwater(int n,int height[]){
@@ -11,7 +11,7 @@ public class exp_04 {
         for(int i=1;i<n;i++){
             leftmax[i]  = Math.max(height[i],leftmax[i-1]);
         }
-        //calculate right max boundary - array
+        //calculate right max boundary - array n  
 
         int rightmax[] = new int[n];
         rightmax[n-1]  = height[n-1];

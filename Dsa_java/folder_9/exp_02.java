@@ -11,7 +11,7 @@ public class exp_02 {
 
         prefix[0] = arr[0];
 
-        for(int i =1;i<prefix.length;i++){
+        for(int i =1;i<prefix.length;i++){  
             prefix[i]  =  prefix[i-1]+arr[i];
         }
 
@@ -19,7 +19,7 @@ public class exp_02 {
              int start = i;
             for(int j=i;j<n;j++){
                 int end = j;
-                currsum = start == 0? prefix[end]: prefix[end] - prefix[start-1];
+                currsum = start == 0? prefix[end]: prefix[end] - prefix[start-1];  // subarray sum
 
                 if(max_sum < currsum){
                     max_sum = currsum;

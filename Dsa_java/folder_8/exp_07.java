@@ -7,9 +7,9 @@ public class exp_07 {
              int start = i;
             for(int j=i;j<n;j++){
                 int end = j;
-                for(int k=start;k<=end;k++){
+                for(int k=start;k<=end;k++){ // print
                     ts++;
-                    System.out.print(arr[k]+" ");
+                    System.out.print(arr[k]+" "); // sub array
                     
                 }
                 System.out.println(" ");

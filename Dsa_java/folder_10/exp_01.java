@@ -5,22 +5,29 @@ import java.util.*;
 public class exp_01 {
 
     public static void bubblesort(int n,int arr[]){
-        int swap  =0 ;
-        for(int turn = 0;turn<n-1;turn++){ //for turn
+        int total_swap  =0 ;
+        for(int turn = 0;turn<n-1;turn++){
+            boolean swapped = false; // track if a swap happens in this turn
             for(int j = 0;j<n-1-turn;j++){
                 if(arr[j]>arr[j+1]){
                     //swap
                     int temp = arr[j];
                     arr[j] = arr[j+1];
                     arr[j+1] = temp;
-                    swap++;
+                    
+                    swapped = true; // mark that a swap occured
+
+                    total_swap++;
 
                 }
                 
             }
+            if(!swapped){
+                break;
+            }
         }
 
-        System.out.println("swap count = "+swap);
+        System.out.println("swap count = "+total_swap);
     }
     
     public static void main(String[] args) {

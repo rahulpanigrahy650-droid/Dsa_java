@@ -1,4 +1,5 @@
-package folder_9;// buyandsell stock 
+package folder_9;// buyandsell stock t.c = O(n)
+// Dsa sheet no 8 ,addignment 3
 import java.util.*;
 
 public class exp_05 {
@@ -39,3 +40,5 @@ public class exp_05 {
     }
     
 }
+
+

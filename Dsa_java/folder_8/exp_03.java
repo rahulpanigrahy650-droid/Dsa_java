@@ -10,7 +10,7 @@ public class exp_03 {
                 max = arr[i]; 
             }
 
-            if (min < arr[i]){
+            if (min > arr[i]){
                 min  = arr[i];
             }
 
@@ -20,7 +20,7 @@ public class exp_03 {
         
         System.out.println("largest element in array is: "+max);
         System.out.println("smallest element in array is : "+min);
-    }
+     }
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
